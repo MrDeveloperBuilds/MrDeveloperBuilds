@@ -6,15 +6,15 @@ I build tools for Windows, Android and the web, then show how they work.
 
 **What if everyone could bring their own camera to the same video chat?**
 
-[![MultiMeet — Your crew. One feed.](thumbnail.png)](https://www.youtube.com/watch?v=e0xk7kRbgZo)
+https://github.com/user-attachments/assets/5d65c852-69ff-4969-990d-ba728f9898ec
 
-[Watch the three-minute tour on YouTube](https://www.youtube.com/watch?v=e0xk7kRbgZo)
+[Watch in 1080p on YouTube](https://www.youtube.com/watch?v=e0xk7kRbgZo)
 
 Run the room server on Windows. Host from Android or the browser extension. Friends open an invite link, check their cameras and join from a browser. MultiMeet combines the group’s cameras and voices into one feed for OmeTV or Monkey.
 
 Rooms support up to eight participants including the host. Check with everyone before sharing their video, audio or reactions with a stranger.
 
-### Inside the tour
+### Jump to a chapter on YouTube
 
 | Start | Chapter |
 |---|---|
